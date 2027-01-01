@@ -1,0 +1,9 @@
+# Windows, 64-bit Python 3.10 or 3.11 recommended
+# Keep MediaPipe's legacy Hands API and NumPy 1.x compatible.
+mediapipe==0.10.18
+numpy==1.26.4
+opencv-contrib-python==4.10.0.84
+pyautogui==0.9.54
+pycaw>=20230407
+comtypes>=1.2.0
+screen-brightness-control>=0.15.0

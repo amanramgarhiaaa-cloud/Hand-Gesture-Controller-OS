@@ -1,0 +1,16 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.vscode/
+.idea/
+.env
+.env.*
+*.log
+screenshot_*.png
+
+# Local data
+settings.local.json
+.coverage
+.pytest_cache/
